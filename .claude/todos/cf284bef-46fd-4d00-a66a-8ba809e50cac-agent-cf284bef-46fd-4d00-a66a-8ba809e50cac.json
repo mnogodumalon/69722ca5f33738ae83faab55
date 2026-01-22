@@ -1,0 +1,27 @@
+[
+  {
+    "content": "Update index.css with theme CSS variables from design brief",
+    "status": "completed",
+    "activeForm": "Updating index.css with theme CSS variables"
+  },
+  {
+    "content": "Update index.html with font and title",
+    "status": "completed",
+    "activeForm": "Updating index.html with font and title"
+  },
+  {
+    "content": "Implement Dashboard.tsx following design brief exactly",
+    "status": "completed",
+    "activeForm": "Implementing Dashboard.tsx"
+  },
+  {
+    "content": "Build project and verify no errors",
+    "status": "completed",
+    "activeForm": "Building project"
+  },
+  {
+    "content": "Deploy to GitHub",
+    "status": "in_progress",
+    "activeForm": "Deploying to GitHub"
+  }
+]

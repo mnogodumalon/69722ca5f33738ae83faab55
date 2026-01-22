@@ -1,0 +1,269 @@
+{
+  "appgroup_id": "69722ca5f33738ae83faab55",
+  "appgroup_name": "Test-Management",
+  "apps": {
+    "testsubjekte": {
+      "app_id": "69722c88bd86f44890e7a123",
+      "name": "Testsubjekte",
+      "controls": {
+        "subjekt_name": {
+          "identifier": "subjekt_name",
+          "label": "Name des Testsubjekts",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "subjekt_beschreibung": {
+          "identifier": "subjekt_beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "kategorie": {
+          "identifier": "kategorie",
+          "label": "Kategorie",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "komponente": "Komponente",
+            "system": "System",
+            "hardware": "Hardware",
+            "software": "Software",
+            "produkt": "Produkt",
+            "sonstiges": "Sonstiges"
+          }
+        },
+        "status": {
+          "identifier": "status",
+          "label": "Status",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "aktiv": "Aktiv",
+            "inaktiv": "Inaktiv",
+            "in_vorbereitung": "In Vorbereitung",
+            "archiviert": "Archiviert"
+          }
+        }
+      }
+    },
+    "testdefinitionen": {
+      "app_id": "69722c8d2b294a6e43c71088",
+      "name": "Testdefinitionen",
+      "controls": {
+        "testverfahren": {
+          "identifier": "testverfahren",
+          "label": "Testverfahren",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "erwartete_dauer": {
+          "identifier": "erwartete_dauer",
+          "label": "Erwartete Dauer (Minuten)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "benoetigte_ausruestung": {
+          "identifier": "benoetigte_ausruestung",
+          "label": "Ben\u00f6tigte Ausr\u00fcstung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "test_name": {
+          "identifier": "test_name",
+          "label": "Name des Tests",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "test_beschreibung": {
+          "identifier": "test_beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    },
+    "testergebnisse": {
+      "app_id": "69722c8e283f1ad30d21a398",
+      "name": "Testergebnisse",
+      "controls": {
+        "durchfuehrungsdatum": {
+          "identifier": "durchfuehrungsdatum",
+          "label": "Durchf\u00fchrungsdatum und -zeit",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "tester_vorname": {
+          "identifier": "tester_vorname",
+          "label": "Vorname des Testers",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "tester_nachname": {
+          "identifier": "tester_nachname",
+          "label": "Nachname des Testers",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "ergebnis_status": {
+          "identifier": "ergebnis_status",
+          "label": "Ergebnis",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "bestanden": "Bestanden",
+            "nicht_bestanden": "Nicht bestanden",
+            "teilweise_bestanden": "Teilweise bestanden",
+            "abgebrochen": "Abgebrochen"
+          }
+        },
+        "beobachtungen": {
+          "identifier": "beobachtungen",
+          "label": "Beobachtungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "messwerte": {
+          "identifier": "messwerte",
+          "label": "Messwerte",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "testsubjekt_referenz": {
+          "identifier": "testsubjekt_referenz",
+          "label": "Testsubjekt",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/69722c88bd86f44890e7a123"
+        },
+        "testdefinition_referenz": {
+          "identifier": "testdefinition_referenz",
+          "label": "Testdefinition",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/69722c8d2b294a6e43c71088"
+        }
+      }
+    },
+    "testdurchfuehrung": {
+      "app_id": "69722c8ee3f9099feed7586b",
+      "name": "Testdurchf\u00fchrung",
+      "controls": {
+        "subjekt_auswahl": {
+          "identifier": "subjekt_auswahl",
+          "label": "Was wird getestet?",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/69722c88bd86f44890e7a123"
+        },
+        "test_auswahl": {
+          "identifier": "test_auswahl",
+          "label": "Welcher Test wird durchgef\u00fchrt?",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/69722c8d2b294a6e43c71088"
+        },
+        "datum_zeit": {
+          "identifier": "datum_zeit",
+          "label": "Datum und Uhrzeit",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "durchfuehrender_vorname": {
+          "identifier": "durchfuehrender_vorname",
+          "label": "Vorname des Durchf\u00fchrenden",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "durchfuehrender_nachname": {
+          "identifier": "durchfuehrender_nachname",
+          "label": "Nachname des Durchf\u00fchrenden",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "resultat": {
+          "identifier": "resultat",
+          "label": "Testergebnis",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "nicht_bestanden": "Nicht bestanden",
+            "teilweise_bestanden": "Teilweise bestanden",
+            "abgebrochen": "Abgebrochen",
+            "bestanden": "Bestanden"
+          }
+        },
+        "notizen": {
+          "identifier": "notizen",
+          "label": "Notizen und Beobachtungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "messergebnisse": {
+          "identifier": "messergebnisse",
+          "label": "Messergebnisse",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Testsubjekte",
+      "Testdefinitionen",
+      "Testergebnisse",
+      "Testdurchf\u00fchrung"
+    ]
+  }
+}
